@@ -4,16 +4,18 @@ public:
     vector<int> parent;
 
     int find(int x) {
-        if (parent[x] != x)
+        if (parent[x] != x){
             parent[x] = find(parent[x]);
+        }
         return parent[x];
     }
 
     vector<bool> friendRequests(int n, vector<vector<int>>& restrictions, vector<vector<int>>& requests) {
         
         parent.resize(n);
-        for (int i = 0; i < n; i++)
+        for (int i = 0; i < n; i++){
             parent[i] = i;
+        }
 
         vector<bool> ans;
 
