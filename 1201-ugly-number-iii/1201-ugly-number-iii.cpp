@@ -1,30 +1,40 @@
-#define ll long long int
+
 class Solution {
 public:
-    ll lcm(ll a,ll b){
-        return (a*b)/(__gcd(a,b));
+    long long gcd(long long a, long long b) {
+        if (b == 0) return a;
+        return gcd(b, a % b);
     }
-    ll uglyhelper(ll m,ll a,ll b,ll c){
-        return m/a+m/b+m/c-(m/lcm(a,b))-(m/lcm(b,c))-(m/lcm(a,c))+(m/lcm(a,lcm(b,c)));
+
+    long long lcm(long long a, long long b) {
+        return (a / gcd(a, b)) * b;
     }
+
     int nthUglyNumber(int n, int a, int b, int c) {
-        ll l=1;
-        ll h=2*1000000000;
-        while(l<=h){
-            ll mid=(l+h)/2;
-            ll cnt=uglyhelper(mid,a,b,c);
-            if(cnt<n){
-                l=mid+1;
+
+        long long ab = lcm(a, b);
+        long long bc = lcm(b, c);
+        long long ac = lcm(a, c);
+
+        long long abc = lcm(ab, c);
+
+        long long low = 1;
+        long long high = 2e9;
+
+        while (low < high) {
+
+            long long mid = low + (high - low) / 2;
+
+            long long count = mid / a + mid / b + mid / c - mid / ab - mid / bc - mid / ac + mid / abc;
+
+            if (count >= n) {
+                high = mid;
             }
-            else if(cnt>=n){
-                if(uglyhelper(mid-1,a,b,c)<n){
-                    return mid;
-                }
-                else{
-                    h=mid-1;
-                }
+            else {
+                low = mid + 1;
             }
         }
-        return l;
+
+        return low;
     }
 };
