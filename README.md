@@ -21,6 +21,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 | [0217-contains-duplicate](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0217-contains-duplicate) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1357-apply-discount-every-n-orders) |
@@ -62,6 +63,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 | [0217-contains-duplicate](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0242-valid-anagram) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/2747-count-zero-request-servers) |
@@ -75,6 +77,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 | [0128-longest-consecutive-sequence](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0242-valid-anagram) |
+| [1202-smallest-string-with-swaps](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1357-apply-discount-every-n-orders) |
 | [2747-count-zero-request-servers](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/2747-count-zero-request-servers) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -118,16 +121,19 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 ## Depth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1267-count-servers-that-communicate) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1267-count-servers-that-communicate) |
 ## Union-Find
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0128-longest-consecutive-sequence) |
+| [1202-smallest-string-with-swaps](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1267-count-servers-that-communicate) |
 | [2076-process-restricted-friend-requests](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/2076-process-restricted-friend-requests) |
 ## Matrix
@@ -190,6 +196,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 | ------- |
 | [0049-group-anagrams](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0242-valid-anagram) |
+| [1202-smallest-string-with-swaps](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
