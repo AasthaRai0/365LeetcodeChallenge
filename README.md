@@ -46,6 +46,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0002-add-two-numbers) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1201-ugly-number-iii) |
@@ -260,4 +261,12 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1201-ugly-number-iii) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
