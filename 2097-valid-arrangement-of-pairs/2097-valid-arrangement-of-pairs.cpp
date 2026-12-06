@@ -1,45 +1,37 @@
 class Solution {
 public:
-    vector<vector<int>> validArrangement(vector<vector<int>>& p) {    
-        unordered_map<int,vector<int>>g;        
-        unordered_map<int,int>degree;        
-        for(auto it:p){
-            g[it[0]].push_back(it[1]);
-            degree[it[0]]++;
-            degree[it[1]]--;
-        }        
-        int start=p[0][0];
-        for(auto it:degree){
-            if(it.second==1){
-                start=it.first;
+    vector<vector<int>> validArrangement(vector<vector<int>>& pairs) {
+        unordered_map<int, list<int>> graph;
+        unordered_map<int, int> inOutDeg;
+        
+        for (auto& pair : pairs) {
+            int start = pair[0], end = pair[1];
+            graph[start].push_back(end);
+            inOutDeg[start]++;  
+            inOutDeg[end]--;   
+        }
+        
+        int startNode = pairs[0][0];
+        for (auto& [node, degree] : inOutDeg) {
+            if (degree == 1) {
+                startNode = node;
                 break;
             }
-        }        
-        stack<int>st;
-        st.push(start);
-        vector<int>seq;
-        
-        while(st.size()>0){            
-            int x=st.top();            
-            while(g[x].size()>0){  
-                int y=g[x].back();
-                g[x].pop_back();
-                st.push(y);
-                x=y;
-            }            
-            int last=st.top();  
-            st.pop();
-            seq.push_back(last);
-            
-        }        
-        reverse(seq.begin(),seq.end());        
-        int n=seq.size();        
-        vector<vector<int>>ans;        
-        for(int i=0;i<=n-2;i++){
-            ans.push_back({seq[i],seq[i+1]});
         }
-                
-        return ans;
+        
+        vector<vector<int>> path;
+        function<void(int)> dfs = [&](int curr) {
+            auto& neighbors = graph[curr];
+            while (!neighbors.empty()) {
+                int next = neighbors.front();
+                neighbors.pop_front();
+                dfs(next);
+                path.push_back({curr, next});
+            }
+        };
+
+        dfs(startNode);
+        reverse(path.begin(), path.end());
+        return path;
     }
-    
 };
