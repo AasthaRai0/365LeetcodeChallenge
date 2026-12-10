@@ -16,6 +16,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0001-two-sum) |
+| [0018-4sum](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0217-contains-duplicate) |
@@ -64,6 +65,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 ## Sorting
 |  |
 | ------- |
+| [0018-4sum](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0242-valid-anagram) |
@@ -118,6 +120,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 ## Two Pointers
 |  |
 | ------- |
+| [0018-4sum](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0018-4sum) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3884-first-matching-character-from-both-ends) |
