@@ -124,6 +124,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3983-subsequence-after-one-replacement) |
 ## Binary Search
 |  |
 | ------- |
@@ -226,6 +227,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 | [3331-find-subtree-sizes-after-changes](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3983-subsequence-after-one-replacement) |
 ## Tree
 |  |
 | ------- |
