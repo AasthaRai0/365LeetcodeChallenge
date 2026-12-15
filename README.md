@@ -30,6 +30,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1882-process-tasks-using-servers) |
+| [1992-find-all-groups-of-farmland](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/2295-replace-elements-in-an-array) |
@@ -137,6 +138,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 | [1202-smallest-string-with-swaps](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Breadth-First Search
@@ -145,6 +147,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 | [1202-smallest-string-with-swaps](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1992-find-all-groups-of-farmland) |
 ## Union-Find
 |  |
 | ------- |
@@ -156,6 +159,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1992-find-all-groups-of-farmland) |
 ## Counting
 |  |
 | ------- |
