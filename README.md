@@ -33,6 +33,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/2301-match-substring-after-replacement) |
@@ -194,6 +195,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 ## Stack
 |  |
 | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Segment Tree
@@ -207,6 +209,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 ## Monotonic Stack
 |  |
 | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Queue
 |  |
