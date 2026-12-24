@@ -58,6 +58,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0002-add-two-numbers) |
+| [0319-bulb-switcher](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1201-ugly-number-iii) |
@@ -351,4 +352,8 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
