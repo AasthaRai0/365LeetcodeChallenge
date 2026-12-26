@@ -2,12 +2,13 @@ class Solution {
 public:
     vector<int> twoSum(vector<int>& nums, int target) {
         int n = nums.size();
+        unordered_map<int, int> f;
         for(int i = 0; i < n; i++) {
-            for(int j = i + 1; j < n; j++) {
-                if(nums[i] + nums[j] == target) {
-                    return {i, j};
-                }
+            int ans = target - nums[i];
+            if(f.find(ans) != f.end()){
+                return {f[ans], i};
             }
+            f[nums[i]]=i;
         }
         return {};
     }
