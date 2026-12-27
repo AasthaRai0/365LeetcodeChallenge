@@ -28,6 +28,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 | [1352-product-of-the-last-k-numbers](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1480-running-sum-of-1d-array](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1480-running-sum-of-1d-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1882-process-tasks-using-servers) |
@@ -238,6 +239,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1352-product-of-the-last-k-numbers) |
+| [1480-running-sum-of-1d-array](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1480-running-sum-of-1d-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2256-minimum-average-difference](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3364-minimum-positive-sum-subarray) |
