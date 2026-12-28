@@ -21,6 +21,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 | [0049-group-anagrams](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0049-group-anagrams) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0128-longest-consecutive-sequence) |
+| [0209-minimum-size-subarray-sum](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0217-contains-duplicate) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -129,6 +130,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 ## Sliding Window
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0209-minimum-size-subarray-sum) |
 | [2747-count-zero-request-servers](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/2747-count-zero-request-servers) |
 | [3364-minimum-positive-sum-subarray](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -154,6 +156,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 ## Binary Search
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0209-minimum-size-subarray-sum) |
 | [1201-ugly-number-iii](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3934-smallest-unique-subarray](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3934-smallest-unique-subarray) |
@@ -241,6 +244,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0209-minimum-size-subarray-sum) |
 | [1352-product-of-the-last-k-numbers](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1352-product-of-the-last-k-numbers) |
 | [1480-running-sum-of-1d-array](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1480-running-sum-of-1d-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
