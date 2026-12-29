@@ -27,6 +27,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 | [0217-contains-duplicate](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0217-contains-duplicate) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0875-koko-eating-bananas](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0875-koko-eating-bananas) |
 | [1202-smallest-string-with-swaps](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1352-product-of-the-last-k-numbers) |
@@ -164,6 +165,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 | [0033-search-in-rotated-sorted-array](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0033-search-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0209-minimum-size-subarray-sum) |
+| [0875-koko-eating-bananas](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0875-koko-eating-bananas) |
 | [1201-ugly-number-iii](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3934-smallest-unique-subarray](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3934-smallest-unique-subarray) |
