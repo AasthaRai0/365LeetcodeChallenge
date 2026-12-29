@@ -52,6 +52,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3693-climbing-stairs-ii](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3693-climbing-stairs-ii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -125,6 +126,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3693-climbing-stairs-ii](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -321,6 +323,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/2097-valid-arrangement-of-pairs) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Combinatorics
 |  |
 | ------- |
@@ -353,6 +356,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -385,4 +389,9 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0672-bulb-switcher-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
