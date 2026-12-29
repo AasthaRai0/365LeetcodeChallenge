@@ -37,6 +37,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1882-process-tasks-using-servers) |
+| [1929-concatenation-of-array](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1929-concatenation-of-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/2097-valid-arrangement-of-pairs) |
@@ -208,6 +209,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 |  |
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [1929-concatenation-of-array](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/1929-concatenation-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/3360-stone-removal-game) |
