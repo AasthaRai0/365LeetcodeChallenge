@@ -19,6 +19,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 | [0018-4sum](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0033-search-in-rotated-sorted-array) |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0049-group-anagrams](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0049-group-anagrams) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0128-longest-consecutive-sequence) |
@@ -166,6 +167,7 @@ Welcome to my **365 LeetCode Challenge** repository! This repo serves as a syste
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0033-search-in-rotated-sorted-array) |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0209-minimum-size-subarray-sum) |
 | [0875-koko-eating-bananas](https://github.com/AasthaRai0/365LeetcodeChallenge/tree/master/0875-koko-eating-bananas) |
